@@ -62,3 +62,4 @@ Set the master output to about minus six dB on day one and leave it there. It ke
 Cherry Audio Ps 20 is a trademark of Cherry Audio. Korg and PS-20 are trademarks of Korg Inc. This page is an independent user interview and is not affiliated with or endorsed by either company.
 
 <!-- m:be476c8a98 -->
+
